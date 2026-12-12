@@ -1,0 +1,12 @@
+[package]
+name = "fmode-report"
+version = "0.1.0"
+edition = "2021"
+authors = ["Mateusz H."]
+license = "MIT"
+
+[lib]
+name = "fmode"
+path = "src/lib.rs"
+
+[dependencies]
